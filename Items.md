@@ -12,17 +12,6 @@ Obtained when a Fried Egg slung from a Frying Pan misses its opponent and hits a
 
 ***
 
-### Netherite Horse Armor
-
-<details><summary>WIP</summary>
-Applies 30 seconds of fire resistance to the horse when it takes fire damage. Has a cooldown of 90 seconds.
-
-**Crafting**
-insert crafting here
-</details>
-
-***
-
 ### Frost Arrow
 Freezes water and slows opponents with the powdered snow effect. 
 
