@@ -1,5 +1,6 @@
 ![icon](https://github.com/user-attachments/assets/e464bafc-0184-46fa-af0d-e1ff3bb8fad9)
-<img width="893" alt="v1 0 0_overview" src="https://github.com/user-attachments/assets/995c726e-ac51-4756-8acc-b60208baaf2a">
+
+<img width="893" alt="Overview" src="https://github.com/user-attachments/assets/ad4d976c-e40d-439e-841f-dea3010c6f5d"/>
 
 ![sizzle](https://github.com/user-attachments/assets/dd406cd2-f796-4310-8008-792b0c8c5543)
 
@@ -21,8 +22,9 @@
 ![netherite_halberd](https://github.com/user-attachments/assets/9922aa26-a50a-4188-9f0b-1559fd188777)
 ![frying_pan](https://github.com/user-attachments/assets/17ccd01f-cd2f-4b5e-84b2-677b4e16f2ca)
 
-![rea_button](https://github.com/user-attachments/assets/4db1bec1-48de-436f-b68f-b228dec00e76)
-![caa_button](https://github.com/user-attachments/assets/7f4685dc-7a8c-45ca-9754-b3b6a32582e7)
-![emi_buttom](https://github.com/user-attachments/assets/c1adee4c-81c0-409d-b6b2-652a2903a188)
+![rea_button](https://github.com/user-attachments/assets/213b99f5-8012-4102-9e22-667d6b5e5bdd)
+![caa_button](https://github.com/user-attachments/assets/e56dccc4-6072-4067-8119-eb387f8cabfe)
+![emi_buttom](https://github.com/user-attachments/assets/739b13e4-2c4f-4033-92f5-5ddfa8f66766)
 ![mialib_button](https://github.com/user-attachments/assets/32d97819-ea78-46ae-8e8b-87ef0ce8c7fc)
-![fabric_api_button](https://github.com/user-attachments/assets/17d6bc9d-4a5b-4264-a770-c61123f42e09)
+![fabric_api_button](https://github.com/user-attachments/assets/81d40a60-1360-41e5-95bc-ff70ed12779c)
+
